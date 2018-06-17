@@ -1,1 +1,1 @@
-Welcome to the generative wiki!
+Welcome to the `generative` wiki!
